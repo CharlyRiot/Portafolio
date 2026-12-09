@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
@@ -14,90 +14,70 @@
     <meta property="twitter:description" content="Portafolio one-page con proyectos reales, demo y código." />
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:image" content="https://portafolio-mu-liart.vercel.app/og-image.jpg" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      document.documentElement.dataset.theme = 'dark';
+      try {
+        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+      } catch {}
+    </script>
     <link rel="stylesheet" href="/src/style.css" />
   </head>
 
   <body>
-    <div class="bg-shapes" aria-hidden="true"></div>
-
-    <header class="wrap header">
-      <div class="topbar">
-        <button class="theme-toggle" type="button" aria-pressed="false">
-          <span class="theme-toggle__dot" aria-hidden="true"></span>
-          <span class="theme-toggle__text">Modo oscuro</span>
-        </button>
+    <a class="skip-link" href="#proyectos">Ir al contenido</a>
+    <div class="section-scan" aria-hidden="true"></div>
+    <header class="hero" id="inicio">
+      <div class="hero-media" aria-hidden="true">
+        <img src="/citas.webp" alt="" width="1280" height="800" fetchpriority="high" />
       </div>
-
-      <div class="hero reveal delay-80">
-        <div class="avatar" aria-hidden="true">CC</div>
-
-        <div class="head">
-          <p class="eyebrow">Portafolio one-page</p>
-          <p class="role role-strong role-name">Carlos Contreras</p>
-          <p class="role role-strong role-sub">Desarrollador enfocado en producto</p>
-          <h1>
-            Producto claro,
-            <span class="accent">software útil</span>
-          </h1>
-          <p class="pitch">
-            Construyo apps que resuelven un problema concreto y se entienden en minutos.
-          </p>
-
-          <div class="actions">
-            <button class="btn primary" type="button" id="open-cv">Ver CV</button>
-            <a class="btn" href="mailto:emm987654@outlook.com">Contactar</a>
-          </div>
-
-          <div class="links">
-            <a href="mailto:emm987654@outlook.com">Email</a>
-          </div>
-
-          <div class="signal">
-            <div class="signal-item">
-              <p class="signal-k">Tiempo a demo</p>
-              <p class="signal-v">2 min</p>
-            </div>
-            <div class="signal-item">
-              <p class="signal-k">Proyectos vivos</p>
-              <p class="signal-v">3</p>
-            </div>
-            <div class="signal-item">
-              <p class="signal-k">Stack base</p>
-              <p class="signal-v">Vite + JS</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-card">
-          <div class="hero-item">
-            <p class="hero-k">Disponible</p>
-            <p class="hero-v">Solo remoto</p>
-          </div>
-          <div class="hero-item">
-            <p class="hero-k">Respuesta</p>
-            <p class="hero-v">24-48 horas</p>
-          </div>
+      <div class="site-bar">
+        <div class="wrap bar-inner">
+          <a class="brand" href="#inicio" aria-label="Carlos Contreras, inicio">CC<span>.</span></a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+          <nav class="site-nav" id="site-nav" aria-label="Principal">
+            <a href="#inicio" aria-current="location">Inicio</a>
+            <a href="#proyectos">Proyectos</a>
+            <a href="#enfoque">Enfoque</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+          <button class="theme-toggle" type="button" aria-label="Modo claro" aria-pressed="false"><span class="theme-toggle__text">Claro</span></button>
         </div>
       </div>
+      <div class="wrap hero-content">
+        <p class="eyebrow">Desarrollador enfocado en producto</p>
+        <h1>Carlos<br />Contreras<span>.</span></h1>
+        <p class="hero-tagline">Producto claro, software útil</p>
+        <p class="pitch">Construyo apps que resuelven un problema concreto y se entienden en minutos.</p>
+        <div class="actions">
+          <a class="btn primary" href="#proyectos">Ver proyectos</a>
+          <button class="btn" type="button" id="open-cv" data-dialog="cv-modal" aria-haspopup="dialog">Ver CV</button>
+          <a class="text-link" href="mailto:emm987654@outlook.com">Contactar</a>
+        </div>
+      </div>
+      <div class="wrap hero-caption">Sistema de Citas Inteligente <span>·</span> Vista ilustrativa</div>
     </header>
 
+    <div class="portfolio-facts">
+      <dl class="wrap signal">
+        <div><dt>Tiempo a demo</dt><dd>2 min</dd></div>
+        <div><dt>Demos disponibles</dt><dd>2</dd></div>
+        <div><dt>Stack base</dt><dd>Vite + JS</dd></div>
+        <div><dt>Disponibilidad</dt><dd>Solo remoto</dd></div>
+        <div><dt>Respuesta</dt><dd>24–48 horas</dd></div>
+      </dl>
+    </div>
     <main class="wrap">
-      <section class="section">
+      <section class="section" id="proyectos" tabindex="-1">
         <h2>Proyectos</h2>
         <p class="sub">
-          3 cosas reales. Un problema. Una solución. Demo y código.
+          Dos demos disponibles y un proyecto en construcción.
         </p>
 
         <div class="grid">
           <!-- Proyecto 1 -->
-          <article class="card reveal delay-120">
+          <article class="card">
+            <figure class="project-media"><img src="/citas.webp" alt="Vista ilustrativa de la agenda semanal del Sistema de Citas Inteligente" width="1280" height="800" loading="lazy" /><figcaption>Vista ilustrativa</figcaption></figure>
             <p class="card-kicker">Producto real</p>
             <div class="card-head">
               <h3>Sistema de Citas Inteligente</h3>
@@ -108,17 +88,18 @@
               <li><span class="k">Problema:</span> reservas con empalmes y cancelaciones desordenadas.</li>
               <li><span class="k">Solución:</span> bloques en tiempo real + cancelación con código + panel admin.</li>
               <li><span class="k">Resultado:</span> 0 empalmes, confirmación en 2 minutos.</li>
-              <li><span class="k">Limitaciones técnicas:</span> <button class="meta-link" type="button" id="open-limitations">Ver alcance</button></li>
+              <li><span class="k">Limitaciones técnicas:</span> <button class="meta-link" type="button" id="open-limitations" data-dialog="limitations-modal" aria-haspopup="dialog">Ver alcance</button></li>
             </ul>
 
             <div class="card-actions">
               <a class="btn primary" href="https://demo-citas.vercel.app/" target="_blank" rel="noreferrer noopener">Ver demo</a>
-              <a class="btn" href="https://github.com/CharlyRiot/PedidosDemo.git" target="_blank" rel="noreferrer noopener">Ver código</a>
+              <span class="code-status">Repositorio por confirmar</span>
             </div>
           </article>
 
           <!-- Proyecto 2 -->
-          <article class="card reveal delay-180">
+          <article class="card">
+            <figure class="project-media"><img src="/pedidos.webp" alt="Vista ilustrativa del tablero de estados del Panel Administrativo de Pedidos" width="1280" height="800" loading="lazy" /><figcaption>Vista ilustrativa</figcaption></figure>
             <p class="card-kicker">Panel PWA</p>
             <div class="card-head">
               <h3>Panel Administrativo de Pedidos</h3>
@@ -133,14 +114,14 @@
 
             <div class="card-actions">
               <a class="btn primary" href="https://pedidos-demo-silk.vercel.app/" target="_blank" rel="noreferrer noopener">Ver demo</a>
-              <a class="btn" href="https://github.com/CharlyRiot/Portafolio.git" target="_blank" rel="noreferrer noopener">Ver código</a>
+              <a class="btn" href="https://github.com/CharlyRiot/PedidosDemo" target="_blank" rel="noreferrer noopener">Ver código</a>
             </div>
           </article>
 
           <!-- Proyecto 3 -->
-          <article class="card card--coming reveal delay-240">
+          <article class="card card--coming">
             <p class="card-kicker">Inclusión</p>
-            <p class="coming" aria-live="polite">En construcción</p>
+            <p class="coming">En construcción</p>
             <div class="card-head">
               <h3>Agenda Comunitaria</h3>
               <p class="tagline">Registros rápidos con cupo vivo.</p>
@@ -149,18 +130,13 @@
             <ul class="meta">
               <li><span class="k">Problema:</span> registros lentos y cupo duplicado.</li>
               <li><span class="k">Solución:</span> registro rápido + cupo dinámico + anti-duplicados.</li>
-              <li><span class="k">Resultado:</span> inscripciones en 30 segundos, cupo controlado.</li>
+              <li><span class="k">Objetivo:</span> inscripciones en 30 segundos, cupo controlado.</li>
             </ul>
-
-            <div class="card-actions">
-              <button class="btn primary disabled" type="button" aria-disabled="true">En construcción</button>
-              <button class="btn disabled" type="button" aria-disabled="true">Se está cocinando</button>
-            </div>
           </article>
         </div>
       </section>
 
-      <section class="section">
+      <section class="section" id="enfoque" tabindex="-1">
         <h2>Enfoque corto</h2>
         <p class="sub">
           Construyo productos que se entienden rápido, funcionan y se mantienen.
@@ -168,30 +144,33 @@
         </p>
 
         <div class="facts">
-          <div class="fact reveal delay-140">
+          <div class="fact">
             <p class="fact-k">Enfoque</p>
             <p class="fact-v">Apps web, paneles admin, automatización, PWAs</p>
           </div>
-          <div class="fact reveal delay-200">
+          <div class="fact">
             <p class="fact-k">Prioridad</p>
             <p class="fact-v">Claridad, performance, seguridad básica, UX clara</p>
           </div>
-          <div class="fact reveal delay-260">
+          <div class="fact">
             <p class="fact-k">Stack común</p>
             <p class="fact-v">TypeScript/JS, Firebase, HTML/CSS, PWA</p>
           </div>
         </div>
       </section>
 
-      <footer class="footer">
+      <footer class="footer" id="contacto" tabindex="-1">
+        <div>
+          <h2>Contacto</h2>
+          <a class="text-link" href="mailto:emm987654@outlook.com">emm987654@outlook.com</a>
+        </div>
         <p>© <span id="year"></span> Carlos Contreras.</p>
       </footer>
     </main>
 
-    <div class="modal" id="cv-modal" aria-hidden="true">
-      <div class="modal-backdrop" data-modal-close></div>
-      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="cv-title">
-        <button class="modal-close" type="button" data-modal-close aria-label="Cerrar modal">
+    <dialog class="modal" id="cv-modal" aria-labelledby="cv-title">
+      <div class="modal-panel">
+        <button class="modal-close" type="button" autofocus data-modal-close aria-label="Cerrar modal">
           <span aria-hidden="true">×</span>
         </button>
 
@@ -209,46 +188,46 @@
           <section class="cv-section">
             <h3>Perfil profesional</h3>
             <ul>
-              <li>Especialista en sistemas, con facilidad para aprender nuevas tecnologias.</li>
-              <li>Experiencia en optimizacion de procesos, integracion de software y monitoreo de equipos.</li>
-              <li>Enfoque practico: hacer que las cosas funcionen mejor y mas simple.</li>
+              <li>Especialista en sistemas, con facilidad para aprender nuevas tecnologías.</li>
+              <li>Experiencia en optimización de procesos, integración de software y monitoreo de equipos.</li>
+              <li>Enfoque práctico: hacer que las cosas funcionen mejor y de forma más simple.</li>
             </ul>
           </section>
 
           <section class="cv-section">
-            <h3>Formacion</h3>
+            <h3>Formación</h3>
             <div class="cv-item">
               <p class="cv-item-title">Instituto de Computo TECI (1999-2002)</p>
               <p>Programador en sistemas y redes</p>
-              <p>Sistemas informaticos</p>
+              <p>Sistemas informáticos</p>
             </div>
           </section>
 
           <section class="cv-section">
             <h3>Experiencia laboral</h3>
             <div class="cv-item">
-              <p class="cv-item-title">Notaria - Lic. Raul Cuevas Sanchez</p>
+              <p class="cv-item-title">Notaría - Lic. Raúl Cuevas Sánchez</p>
               <p class="cv-item-sub">Chiautempan, Tlaxcala | 08/2018 - 07/2021</p>
               <ul>
-                <li>Jefe de sistemas y gestion de expedientes.</li>
-                <li>Atencion y asesoria al cliente.</li>
-                <li>Contabilizacion de facturas y conciliacion bancaria.</li>
-                <li>Planificacion de tareas y apoyo interdepartamental.</li>
-                <li>Gestion y documentacion de informacion en sistemas.</li>
+                <li>Jefe de sistemas y gestión de expedientes.</li>
+                <li>Atención y asesoría al cliente.</li>
+                <li>Contabilización de facturas y conciliación bancaria.</li>
+                <li>Planificación de tareas y apoyo interdepartamental.</li>
+                <li>Gestion y documentación de información en sistemas.</li>
                 <li>Optimizacion de procesos internos.</li>
                 <li>Manejo de expedientes digitales y formularios.</li>
               </ul>
             </div>
             <div class="cv-item">
-              <p class="cv-item-title">Calcomania Express - Francisco Montaño</p>
-              <p class="cv-item-sub">Cordoba, Ver. | 11/2008 - 06/2018</p>
+              <p class="cv-item-title">Calcomanía Express - Francisco Montaño</p>
+              <p class="cv-item-sub">Córdoba, Ver. | 11/2008 - 06/2018</p>
               <ul>
-                <li>Jefe de sistemas y disenador grafico.</li>
-                <li>Branding e identidad grafica.</li>
-                <li>Diseno editorial, carteleria y material impreso.</li>
-                <li>Retoque fotografico y trabajo vectorial.</li>
-                <li>Fotografia y edicion de producto.</li>
-                <li>Contenido audiovisual (video, infografias, guias).</li>
+                <li>Jefe de sistemas y diseñador gráfico.</li>
+                <li>Branding e identidad gráfica.</li>
+                <li>Diseño editorial, cartelería y material impreso.</li>
+                <li>Retoque fotográfico y trabajo vectorial.</li>
+                <li>Fotografía y edición de producto.</li>
+                <li>Contenido audiovisual (video, infografías, guías).</li>
                 <li>Anuncios para prensa y medios.</li>
                 <li>Proyectos de diseno completos, de concepto a entrega.</li>
               </ul>
@@ -256,12 +235,12 @@
           </section>
 
           <section class="cv-section">
-            <h3>Aptitudes tecnicas</h3>
+            <h3>Aptitudes técnicas</h3>
             <ul>
-              <li>Supervision, analisis, actualizacion y configuracion de sistemas.</li>
-              <li>Mantenimiento de equipos de computo.</li>
+              <li>Supervisión, análisis, actualización y configuración de sistemas.</li>
+              <li>Mantenimiento de equipos de cómputo.</li>
               <li>Integracion de bases de datos en red.</li>
-              <li>Contabilidad basica.</li>
+              <li>Contabilidad básica.</li>
             </ul>
           </section>
 
@@ -278,8 +257,8 @@
           <section class="cv-section">
             <h3>Idiomas</h3>
             <div class="cv-tags">
-              <span>Espanol</span>
-              <span>LSM (Lengua de Senas Mexicana)</span>
+              <span>Español</span>
+              <span>LSM (Lengua de Señas Mexicana)</span>
             </div>
           </section>
 
@@ -287,17 +266,16 @@
             <h3>Actividades y voluntariado</h3>
             <ul>
               <li>Trabajo comunitario voluntario.</li>
-              <li>Clases a personas sordas como Testigo de Jehova.</li>
+              <li>Clases a personas sordas como Testigo de Jehová.</li>
             </ul>
           </section>
         </div>
       </div>
-    </div>
+    </dialog>
 
-    <div class="modal" id="limitations-modal" aria-hidden="true">
-      <div class="modal-backdrop" data-modal-close></div>
-      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="limitations-title">
-        <button class="modal-close" type="button" data-modal-close aria-label="Cerrar modal">
+    <dialog class="modal" id="limitations-modal" aria-labelledby="limitations-title">
+      <div class="modal-panel">
+        <button class="modal-close" type="button" autofocus data-modal-close aria-label="Cerrar modal">
           <span aria-hidden="true">×</span>
         </button>
 
@@ -326,7 +304,7 @@
           </section>
         </div>
       </div>
-    </div>
+    </dialog>
 
     <script type="module" src="/src/main.js"></script>
   </body>

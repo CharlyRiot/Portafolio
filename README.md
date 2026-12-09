@@ -1,18 +1,18 @@
-# Portafolio
+﻿# Portafolio
 
-Portafolio one-page con proyectos reales, demos y enlaces al codigo. Enfocado en
+Portafolio de una página con proyectos reales, demos y enlaces al código. Enfocado en
 mostrar el trabajo de forma clara y directa.
 
 ## Demo
 
-- Produccion: https://portafolio-mu-liart.vercel.app/
+- Producción: https://portafolio-mu-liart.vercel.app/
 
-## Instalacion
+## Instalación
 
-Requisitos: Node.js 18+
+Requisitos: Node.js 20.19.x o 22.12+ (compatible con Vite 7)
 
 ```bash
-npm install
+npm ci
 ```
 
 ## Desarrollo
@@ -30,7 +30,7 @@ npm run build
 ## Deploy
 
 Este proyecto se despliega en Vercel conectado al repo de GitHub.
-Con cada push a `main`, Vercel construye y publica automaticamente.
+Con cada push a `main`, Vercel construye y publica automáticamente.
 
 ## Contacto
 
